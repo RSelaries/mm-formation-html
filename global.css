@@ -1,0 +1,100 @@
+@import url(./fonts/fonts.css);
+
+html {
+    height: 100%;
+}
+
+body {
+    --bg-color: #111010;
+    --panel-color: #191717;
+    --border-color: #2f2e2e;
+    --text-color: #efe9e9;
+    --text-muted-color: #777;
+    --article-size: 800px;
+
+    color: var(--text-color);
+    margin: 0px;
+    background-color: var(--bg-color);
+    font-family: Prompt;
+    font-size: 16px;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+*::selection {
+    color: var(--bg-color);
+    background-color: #f00;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    background-color: var(--panel-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.5em 4em;
+    gap: 1em;
+    box-shadow: 0 0 35px #0009;
+
+    a {
+        font-weight: 700;
+        font-size: 1.1em;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline dashed;
+    }
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--panel-color);
+    border-top: 1px solid var(--border-color);
+    padding: 0 4em;
+    font-family: Lineal;
+    justify-content: center;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Lineal;
+}
+
+h1 {
+    margin-top: 0.8em;
+    margin-bottom: 0.4em;
+    font-size: 2em;
+    font-weight: 900;
+}
+
+p {
+    font-weight: 200;
+    line-height: 1.2em;
+    margin: 0.5em 0;
+}
+
+small {
+    font-size: 0.8;
+    font-weight: 100;
+    color: var(--text-muted-color);
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+    text-decoration: underline dashed;
+}
+
+article {
+    max-width: var(--article-size);
+    width: calc(100% - 8rem);
+    padding: 4rem;
+    display: inline-block;
+    align-self: center;
+}
