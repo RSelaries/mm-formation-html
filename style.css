@@ -5,29 +5,6 @@ main {
     flex-direction: row;
 }
 
-aside {
-    max-width: calc(150px + 4rem);
-    padding: 2rem;
-    background-color: var(--panel-color);
-    border-right: 1px solid var(--border-color);
-
-    img {
-        width: 150px;
-        margin-bottom: 1.5rem;
-        border: 1px solid var(--text-color);
-    }
-
-    p {
-        text-align: justify;
-        text-justify: distribute;
-    }
-
-    h1 {
-        font-weight: 100;
-        line-height: 1em;
-    }
-}
-
 #content {
     width: 100%;
     display: flex;

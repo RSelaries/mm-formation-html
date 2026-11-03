@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Messagerie</title>
+    <link rel="stylesheet" href="../global.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/"><small>1.</small> Présentation</a>
+            <a href="/messagerie"><small>2.</small> Messagerie</a>
+        </nav>
+    </header>
+    <main class="flex flex-col p-[2rem]">
+        <article class="bg-neutral-900">
+            <div class="flex flex-row gap-10">
+                <img class="object-cover w-20 h-20 rounded-full" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRnnLECvNfNKkjrq4AxaSBk8KXM7VJ49d2WIGmJu4xqVCXwtS9g3cBNMM&s=10" alt="Poutou le goat">
+                <h1>Philippe Poutou</h1>
+            </div>
+            <div class="flex-col flex gap-3">
+                <p class="border-3 border-sky-700 bg-sky-200 text-sky-900 p-2 px-5 w-max rounded-3xl">
+                    Salut l'ami! Veux-tu rejoindre mon parti ?
+                </p>
+                <p class="self-end border-3 border-taupe-700 bg-taupe-200 text-taupe-900 p-2 px-5 w-max rounded-3xl">
+                    Philippe Poutou ?!
+                </p>
+                <p class="border-3 border-sky-700 bg-sky-200 text-sky-900 p-2 px-5 w-max rounded-3xl">
+                    Et oui c'est moi Philippe Poutou haha ^^
+                </p>
+                <p class="border-3 border-sky-700 bg-sky-200 text-sky-900 p-2 px-5 w-max rounded-3xl">
+                    Alors, tu veux nous aider à démolire le système capitaliste ? 👉👈
+                </p>
+                <p class="self-end border-3 border-taupe-700 bg-taupe-200 text-taupe-900 p-2 px-5 w-max rounded-3xl">
+                    C'est d'accord mon Philou !
+                </p>
+            </div>
+            <div class="flex flex-row gap-3 bg-taupe-200 p-2 rounded-2xl mt-10 text-taupe-900">
+                <textarea class="flex-1 border p-2 h-10 rounded-xl border-taupe-700" name="" id="">Marie moi Poutou !</textarea>
+                <button class="cursor-pointer bg-sky-600 rounded-xl p-2 px-5">
+                    Envoyer
+                </button>
+            </div>
+        </article>
+    </main>
+    <footer>
+        <p>Prolétaires de tous les pays, unissez-vous !</p>
+    </footer>
+</body>
+</html>
