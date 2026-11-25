@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="h-1/1">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Marketplace</title>
+</head>
+<body class="flex flex-col h-1/1">
+    <header class="place-content-between flex flex-row bg-slate-950 text-slate-50 font-bold p-3 px-20 items-center">
+        <div class="cursor-pointer">
+            <h4 class="text-xl font-thin">Vlave</h4>
+            <h1 class="text-4xl leading-[70%] pb-3">Vapeur</h1>
+        </div>
+        <nav class="flex flex-row gap-3">
+            <a class="hover:underline hover:decoration-dashed" href="/"><small>1.</small> Présentation</a>
+            <a class="hover:underline hover:decoration-dashed" href="/messagerie"><small>2.</small> Messagerie</a>
+            <a class="hover:underline hover:decoration-dashed" href="/marketplace"><small>3.</small> Marketplace</a>
+        </nav>
+        <div class="flex flex-row items-center gap-3">
+            <button class="cursor-pointer bg-blue-400 border-3 border-slate-800 text-slate-950 py-0.5 px-3 rounded-full">Se déconnecter</button>
+            <img class="w-10 h-10 object-cover rounded-full" src="https://img.redbull.com/images/c_fill,g_auto,w_450,h_600/q_auto,f_auto/redbullcom/2017/07/13/f35f87b7-93ee-4d30-935a-dbfdb77d22cd/hollow-knight-switch.jpg.jpg" alt="">
+        </div>
+    </header>
+    <main class="flex flex-col items-center flex-1">
+        <nav class="bg-indigo-800 flex flex-row justify-center w-1/1">
+            <a class="p-5 px-10 bg-indigo-600 border hover:text-neutral-100 hover:scale-110 hover:bg-indigo-500 border-slate-800" href="">Jeux</a>
+            <a class="p-5 px-10 bg-indigo-600 border hover:text-neutral-100 hover:scale-110 hover:bg-indigo-500 border-slate-800" href="">Promotions</a>
+            <a class="p-5 px-10 bg-indigo-600 border hover:text-neutral-100 hover:scale-110 hover:bg-indigo-500 border-slate-800" href="">Liste de souhaits</a>
+        </nav>
+        <article class="max-w-230 w-1/1 shadow-2xl grid grid-cols-3 p-8 font-bold text-neutral-100 gap-3">
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://m.media-amazon.com/images/M/MV5BMGIyYmJmZDgtOWQ1Ny00NDFiLTk2OTgtM2Q2ZWQ4OWIxZjg3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+                <div class="p-4">
+                    <h1 class="">Hollow Knight</h1>
+                    <h2 class="font-thin">Team Cheery</h2>
+                </div>
+            </a>
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://m.media-amazon.com/images/M/MV5BMWFhNGFmZWMtMmFiMi00NDA1LWIyMmMtNjE5YjVlY2VmNDMwXkEyXkFqcGc@._V1_.jpg">
+                <div class="p-4">
+                    <h1 class="">Disco Elysium</h1>
+                    <h2 class="font-thin">ZA/UM</h2>
+                </div>
+            </a>
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://store-images.s-microsoft.com/image/apps.7475.67120997535715720.38c3e502-0019-4560-826e-634bbaf5cb4b.49bae061-49f7-4594-b2e4-17e7e25756ab">
+                <div class="p-4">
+                    <h1 class="">Outer Wilds</h1>
+                    <h2 class="font-thin">Mobius Digital</h2>
+                </div>
+            </a>
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://store-images.s-microsoft.com/image/apps.31289.65371894126242138.81c958b9-c96e-47c6-81fa-93c549ea1a80.d4e80794-bb66-4944-9b45-d4f6f32dde91">
+                <div class="p-4">
+                    <h1 class="">Dishonored</h1>
+                    <h2 class="font-thin">Arkane Studio</h2>
+                </div>
+            </a>
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://howlongtobeat.com/games/148484_Slay_the_Spire_II.jpg">
+                <div class="p-4">
+                    <h1 class="">Slay the Spire</h1>
+                    <h2 class="font-thin">Mega Crit</h2>
+                </div>
+            </a>
+            <a href="#" class="bg-slate-800 border-1 border-slate-900 shadow-xl flex flex-col">
+                <img class="w-1/1" src="https://howlongtobeat.com/games/109862_Lorelei_and_the_Laser_Eyes.jpg">
+                <div class="p-4">
+                    <h1 class="">Lorelei and the Laser Eyes</h1>
+                    <h2 class="font-thin">Simogo</h2>
+                </div>
+            </a>
+        </article>
+    </main>
+</body>
+</html>
