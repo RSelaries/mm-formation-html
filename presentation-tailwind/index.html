@@ -1,11 +1,72 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html style="min-height: 100%; display: flex; flex-direction: column;" lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Présentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    :root { font-family: Prompt;}
+    </style>
 </head>
-<body>
-    
+<body class="flex-1 flex flex-col font-light bg-neutral-950 overflow-x-hidden">
+    <header class="text-white bg-red-700">
+        <h1 class="text-4xl text-center font-black p-4 uppercase rotate-[1deg]">Ma super page</h1>
+        <nav class="bg-red-800 flex justify-end rotate-[1deg] origin-left scale-x-[1.005] px-4 py-1 gap-4">
+            <a class="hover:underline" href="../site-moche/">Site Moche</a>
+            <a class="hover:underline" href="#">Présentation</a>
+        </nav>
+    </header>
+
+    <main class="flex-1 my-10 text-white -skew-y-1">
+        <h1 class="mx-40 bg-red-700 text-6xl font-black uppercase p-8 text-center">Mes passions</h1>
+        <div class="mx-40 grid-cols-3 grid text-red-700 my-10 text-[3vw] leading-[100%] gap-6 font-black">
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://www.radiofrance.fr/pikapi/images/54daf149-2b44-4b3c-b9ab-a91d59fd4e7e/2048)]">
+                <h2>LA FANFARE</h2>
+            </div>
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://static.actu.fr/uploads/2019/12/lacrymogene-a-caen-1.jpg)]">
+                <h2>LA RÉVOLUTION</h2>
+            </div>
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREXjnZRNMFe7Y-fYSuVMEhZQLvVSgbgSOwrcuweYhHJVi1Ka-LHjtdLeXV&s=10)]">
+                <h2>LES BLOCAGES</h2>
+            </div>
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://upload.wikimedia.org/wikipedia/commons/f/f7/PalestineRailways-1946-sabotage-JaffaJerusalem-1.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original)]">
+                <h2>LES SABOTAGES</h2>
+            </div>
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://img.over-blog-kiwi.com/0/55/61/98/20171027/ob_11b55e_zad.jpg)]">
+                <h2>LES ZADS</h2>
+            </div>
+            <div class="aspect-video flex items-center justify-center text-center bg-center bg-cover bg-[url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgL8_HxzciYLLvcqs5Eok0qL-iSTZP5YPZioG4w3wMQo-XcUximJIn09SD&s=10)]">
+                <h2>LES MANIFS SAUVAGES</h2>
+            </div>
+        </div>
+
+        <section class="bg-red-700">
+            <h1 class="text-6xl font-black uppercase p-8 text-center">Mon jeu préféré</h1>
+
+            <div class="mx-40 flex gap-6">
+                <div class="bg-cover aspect-[4/2] flex-[2] bg-[url(../images/De-martinaise-revitalization.jpg)]"></div>
+                <div class="flex-1">
+                    <h2 class="text-2xl font-bold">Disco Elysium <span class="text-lg font-light">- ZA/UM</span></h2>
+                    <blockquote>
+                        Incarnez un enquêteur, au système de talents unique, et arpentez tout un pan urbain. Interrogez des personnages inoubliables, résolvez des crimes ou acceptez des pots-de-vin. Devenez un héros ou une véritable épave.
+                    </blockquote>
+                    <br>
+                    <cite>
+                        - Steam
+                    </cite>
+                </div>
+            </div>
+        </section>
+        <div class="bg-red-700 h-5 scale-y-[900%] origin-[5%] z-[-1000] relative"></div>
+    </main>
+
+    <footer class="bg-red-800 text-white text-center p-2 z-[100]">
+        <div>
+            <p>Copyleft🄯</p>
+            <p>nepasrepondre@mail.com</p>
+        </div>
+    </footer>
 </body>
 </html>
