@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html class="h-screen" lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face { font-family: w95; src: url(../../fonts/w95/w95fa.woff2); font-weight: normal; }
+        @font-face { font-family: w95; src: url(../../fonts/w95/w95fa-bold.woff2); font-weight: bold; }
+        @font-face { font-family: pixelta; src: url(../../fonts/Pixelta.ttf); }
+    </style>
+</head>
+<body class="h-screen flex-1 flex flex-col font-light bg-[#008080] overflow-x-hidden flex flex-col font-[w95] text-[16px]">
+    <main class="min-h-0 justify-center flex-1 p-[22px] flex flex-row gap-[10px]">
+        <div class="min-h-0 max-w-[1200px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+            <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Articles</h1>
+            <div class="flex flex-row py-[3px] px-[6px] gap-[9px]">
+                <button><span class="underline">F</span>ile</button>
+                <button><span class="underline">E</span>dit</button>
+                <button><span class="underline">S</span>earch</button>
+                <button><span class="underline">H</span>elp</button>
+            </div>
+            <div class="min-h-0 flex bg-white flex-1 p-[6px] gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282,inset_-6px_-6px_0_#c3c3c3,inset_6px_6px_0_black]">
+                <div class="min-h-0 overflow-y-auto p-[6px] flex-1 flex flex-col gap-[9px]">
+                    <a href="#" class="gap-[9px] flex flex-row w-[fit-content]">
+                        <img class="border-black border-[3px] aspect-video object-cover w-[220px]" src="https://leclaireur.fnac.com/wp-content/uploads/2021/10/evangelion-01.jpg" alt="">
+                        <div class="flex flex-col">
+                            <h1 class="font-[pixelta] text-[25px]">Evangelion</h1>
+                            <p>
+                                Neon Genesis Evangelion (新世紀エヴァンゲリオン, Shin Seiki Evangerion?, littéralement L'Évangile du Nouveau Siècle[1]), souvent abrégé Evangelion[2] (ou parfois simplement Eva[3],[4]), est une série d'animation japonaise écrite et réalisée par Hideaki Anno et produite par le studio Gainax. Elle est composée de 26 épisodes et a été diffusée originellement au Japon d'octobre 1995 à mars 1996 sur la chaîne TV Tokyo avant d'être distribuée en VHS en France en septembre 1996 par Dynamic Visions.
+                            </p>
+                        </div>
+                    </a>
+                    <hr class="border-[0] bg-[#c3c3c3] border-t-[3px] border-[#828282] h-[6px]">
+                    <a href="#" class="gap-[9px] flex flex-row w-[fit-content]">
+                        <img class="border-black border-[3px] aspect-video object-cover w-[220px]" src="https://www.journaldujapon.com/wp-content/uploads/2014/12/jojo_s_bizarre_adventure_wallpaper_by_franky4fingersx2-d73oy5d.jpg" alt="">
+                        <div class="flex flex-col">
+                            <h1 class="font-[pixelta] text-[25px]">JoJo's Bizarre Adventure</h1>
+                            <p>
+                                JoJo's Bizarre Adventure (ジョジョの奇妙な冒険, JoJo no kimyō na bōken?) est un manga de Hirohiko Araki. Il est prépublié entre 1986 et 2004 dans l'hebdomadaire Weekly Shōnen Jump, puis depuis 2005 dans le magazine mensuel Ultra Jump. La version française est initialement publiée par J'ai lu de 2002 à 2005, puis par les éditions Tonkam depuis 2007.
+                            </p>
+                        </div>
+                    </a>
+                    <hr class="border-[0] bg-[#c3c3c3] border-t-[3px] border-[#828282] h-[6px]">
+                    <a href="#" class="gap-[9px] flex flex-row w-[fit-content]">
+                        <img class="border-black border-[3px] aspect-video object-cover w-[220px]" src="https://cdn.shopify.com/s/files/1/0904/1146/7081/files/attack-one-titan-univers.jpg?v=1774615769" alt="">
+                        <div class="flex flex-col">
+                            <h1 class="font-[pixelta] text-[25px]">L'Attaque des Titans</h1>
+                            <p>
+                                L'Attaque des Titans (進撃の巨人, Shingeki no Kyojin?, litt. « Le Géant assaillant », souvent abrégé SnK), aussi connu sous le titre anglais Attack on Titan, est un shōnen manga écrit et dessiné par Hajime Isayama. Il est prépublié entre septembre 2009 et avril 2021 dans le magazine Bessatsu Shōnen Magazine puis compilé en trente-quatre volumes reliés par l’éditeur Kōdansha. La version française est publiée en intégralité par Pika Édition dans la collection seinen entre juin 2013 et octobre 2021.
+                            </p>
+                        </div>
+                    </a>
+                    <hr class="border-[0] bg-[#c3c3c3] border-t-[3px] border-[#828282] h-[6px]">
+                    <a href="#" class="gap-[9px] flex flex-row w-[fit-content]">
+                        <img class="border-black border-[3px] aspect-video object-cover w-[220px]" src="https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain%2Cformat=auto%2Cquality=85%2Cwidth=1200%2Cheight=675/catalog/crunchyroll/9f245acc9e1548adca3ff938ba401f4b.jpe" alt="">
+                        <div class="flex flex-col">
+                            <h1 class="font-[pixelta] text-[25px]">Serial Experiments Lain</h1>
+                            <p>
+                                Serial Experiments Lain (シリアルエクスペリメンツレイン, Shiriaru ekusuperimentsu Rein?) est une série d'animation japonaise de 13 épisodes diffusée pour la première fois au Japon du 6 juillet 1998 au 28 septembre 1998 sur TV Tokyo. Coproduit par Yasuyuki Ueda (en) et Shōjirō Abe, écrit par Chiaki J. Konaka et réalisé par Ryūtarō Nakamura, il est produit par le studio d'animation Triangle Staff et présente des character designs originaux de Yoshitoshi Abe. On y suit Lain Iwakura, une adolescente de la banlieue japonaise et sa relation au Wired, un réseau informatique global similaire à internet.
+                            </p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="gap-[6px] flex-wrap flex flex-row bg-[#C3C3C3] px-[12px] pb-[3px] pt-[9px] shadow-[inset_0_3px_0_#c3c3c3,inset_0_6px_0_white]">
+        <a href="../" class="max-w-[200px] whitespace-nowrap flex-1 p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Accueil
+            </p>
+        </a>
+        <div class="bg-white max-w-[200px] flex-1 p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_black,inset_-6px_-6px_0_#c3c3c3,inset_6px_6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] border-dashed">
+                Articles
+            </p>
+        </div>
+        <a href="./evangelion/" class="max-w-[200px] whitespace-nowrap flex-1 p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Dernier article
+            </p>
+        </a>
+        <a href="../populaires/" class="max-w-[200px] whitespace-nowrap flex-1 p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Les plus populaires
+            </p>
+        </a>
+        <div class="flex-1 flex justify-end">
+            <div class="p-[3px] px-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                03:33
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html style="min-height: 100%; display: flex; flex-direction: column;" lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face { font-family: w95; src: url(../fonts/w95/w95fa.woff2); font-weight: normal; }
+        @font-face { font-family: w95; src: url(../fonts/w95/w95fa-bold.woff2); font-weight: bold; }
+        @font-face { font-family: pixelta; src: url(../fonts/Pixelta.ttf); }
+    </style>
+</head>
+<body class="max-h-[100vh] flex-1 flex flex-col font-light bg-[#008080] overflow-x-hidden flex flex-col font-[w95] text-[16px]">
+    <main class="overflow-y-scroll flex-1 p-[22px] max-h-[100%] flex flex-col gap-[10px]">
+        <div class="shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+            <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Titre</h1>
+            <h2 class="text-center font-[pixelta] text-[8vw] pt-[2vw] leading-[70%]">Club Anime Paris et Banlieux</h2>
+        </div>
+        <div class="flex flex-row gap-[10px]">
+            <div class="h-[fit-content] gap-[6px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+                <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Membres</h1>
+                <div class="p-[3px] pr-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                    <img class="object-cover w-[50px] h-[50px] border-[3px] border-black" src="https://pbs.twimg.com/profile_images/1617569574886555661/R2wqj3W-_400x400.jpg" alt="">
+                    <p class="font-bold">Feldoupe</p>
+                </div>
+                <div class="p-[3px] pr-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                    <img class="object-cover w-[50px] h-[50px] border-[3px] border-black" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSvrjcOUYzX81q2x0YqgW4sz1sqp0n9jUbg-qcoyYce6rSrVdDEX8xiJGb&s=10" alt="">
+                    <p class="font-bold">Nite Mind</p>
+                </div>
+                <div class="p-[3px] pr-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                    <img class="object-cover w-[50px] h-[50px] border-[3px] border-black" src="https://static1.squarespace.com/static/5b18735a3917ee20d18a2117/5b67b256aa4a99f211d7d5df/67a1338bbe37b21493712d1f/1742829046953/twutter.jpg?format=1500w" alt="">
+                    <p class="font-bold">Alan</p>
+                </div>
+            </div>
+            <div class="min-h-[100%] flex-1 flex flex-row justify-center">
+                <div class="flex-1 max-w-[700px] gap-[6px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+                    <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Bannière</h1>
+                    <div class="p-[3px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                        <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2025/03/untitled-design-2025-03-21t134632-665-2.jpg?w=1600&h=1200&fit=crop" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="gap-[6px] flex-wrap flex flex-row bg-[#C3C3C3] px-[12px] pb-[3px] pt-[9px] shadow-[inset_0_3px_0_#c3c3c3,inset_0_6px_0_white]">
+        <div class="bg-white max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_black,inset_-6px_-6px_0_#c3c3c3,inset_6px_6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] border-dashed">
+                Accueil
+            </p>
+        </div>
+        <a href="./articles/" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Articles
+            </p>
+        </a>
+        <a href="./articles/evangelion/" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Dernier article
+            </p>
+        </a>
+        <a href="./populaires/" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Les plus populaires
+            </p>
+        </a>
+        <div class="flex-1 flex justify-end">
+            <div class="p-[3px] px-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                03:33
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

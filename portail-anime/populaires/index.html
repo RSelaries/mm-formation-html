@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html style="min-height: 100%; display: flex; flex-direction: column;" lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face { font-family: w95; src: url(../../fonts/w95/w95fa.woff2); font-weight: normal; }
+        @font-face { font-family: w95; src: url(../../fonts/w95/w95fa-bold.woff2); font-weight: bold; }
+        @font-face { font-family: pixelta; src: url(../../fonts/Pixelta.ttf); }
+    </style>
+</head>
+<body class="max-h-[100vh] flex-1 flex flex-col font-light bg-[#008080] overflow-x-hidden flex flex-col font-[w95] text-[16px]">
+    <main class="overflow-y-scroll items-center flex-1 p-[22px] max-h-[100%] flex flex-col gap-[40px]">
+        <div class="w-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+            <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Titre</h1>
+            <h2 class="text-center font-[pixelta] text-[90px] p-0 leading-[100%]">Les plus populaires</h2>
+        </div>
+        <div class="gap-[10px] items-end flex flex-row max-w-[800px]">
+            <div class="flex flex-1 flex-col gap-[30px]">
+                <div class="h-[fit-content] flex-1 flex flex-row justify-center">
+                    <div class="flex-1 max-w-[700px] gap-[6px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+                        <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">JoJo's Bizarre Adventure</h1>
+                        <div class="p-[3px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                            <img src="https://image.api.playstation.com/cdn/UP0700/CUSA04897_00/9KyMrO6GjTtcrj1lC0aBENsrJroVszez.png?w=440" alt="">
+                        </div>
+                    </div>
+                </div>
+                <h1 class="font-[pixelta] text-[50px] text-center">2</h1>
+            </div>
+            <div class="flex flex-1 flex-col gap-[30px]">
+                <div class="h-[fit-content] flex-1 flex flex-row justify-center">
+                    <div class="flex-1 max-w-[700px] gap-[6px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+                        <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Evangelion</h1>
+                        <div class="p-[3px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                            <img src="https://m.media-amazon.com/images/M/MV5BZjZjZGI3ZDQtODNmZC00NjE0LTlmYTUtOTljMWI2YjNmMTQ0XkEyXkFqcGc@._V1_.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <h1 class="font-[pixelta] text-[50px] text-center">1</h1>
+            </div>
+            <div class="flex flex-1 flex-col gap-[30px]">
+                <div class="h-[fit-content] flex-1 flex flex-row justify-center">
+                    <div class="flex-1 max-w-[700px] gap-[6px] flex flex-col shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_#c3c3c3,inset_-6px_-6px_0_#828282,inset_6px_6px_0_white] p-[9px] bg-[#c3c3c3]">
+                        <h1 class="bg-[#000082] font-bold text-white p-[0_8px]">Attaque des titans</h1>
+                        <div class="p-[3px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                            <img src="https://i.ytimg.com/vi/BLCbsDuXy-I/maxresdefault.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <h1 class="font-[pixelta] text-[50px] text-center">3</h1>
+            </div>
+        </div>
+    </main>
+    <footer class="gap-[6px] flex-wrap flex flex-row bg-[#C3C3C3] px-[12px] pb-[3px] pt-[9px] shadow-[inset_0_3px_0_#c3c3c3,inset_0_6px_0_white]">
+        <a href="../" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Accueil
+            </p>
+        </a>
+        <a href="../articles/" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Articles
+            </p>
+        </a>
+        <a href="../articles/evangelion/" class="max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_black,inset_3px_3px_0_white,inset_-6px_-6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] hover:border-black border-dashed">
+                Dernier article
+            </p>
+        </a>
+        <div class="bg-white max-w-[200px] flex-1 whitespace-nowrap p-[6px_9px_9px_6px] font-bold leading-[100%] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_black,inset_-6px_-6px_0_#c3c3c3,inset_6px_6px_0_#828282] bg-[#c3c3c3]">
+            <p class="box-border border-[3px] border-[#0000] border-dashed">
+                Les plus populaires
+            </p>
+        </div>
+        <div class="flex-1 flex justify-end">
+            <div class="p-[3px] px-[12px] flex flex-row items-center gap-[9px] shadow-[inset_-3px_-3px_0_white,inset_3px_3px_0_#828282]">
+                03:33
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
